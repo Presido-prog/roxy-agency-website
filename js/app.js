@@ -268,7 +268,7 @@
   }
 
   function tgUrl(s) {
-    return safeUrl(s.telegramUrl) || "https://t.me/roxybchosts";
+    return safeUrl(s.telegramUrl) || "https://t.me/bigolivestreamers";
   }
 
   function tgLabel(s) {
@@ -292,14 +292,14 @@
       esc(t.kicker || "Join our Telegram community") +
       "</p>" +
       '<h2 class="sec-h">' +
-      esc(t.title || "Streamers Academy on Telegram") +
+      esc(t.title || "Work From Home on Telegram") +
       "</h2>" +
       (t.sub ? '<p class="sec-sub">' + fmt(t.sub) + "</p>" : "") +
       '<a class="btn btn-tg btn-big" href="' +
       esc(url) +
       '" target="_blank" rel="noopener">' +
       '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.2-8.3c.4-.4-.1-.6-.6-.2L6 13.6 1.1 12c-1.1-.3-1.1-1.1.2-1.6L20.5 3c.9-.3 1.7.2 1.4 1.3z"/></svg>' +
-      esc(t.button || "Join Streamers Academy on Telegram") +
+      esc(t.button || "Join Work From Home on Telegram") +
       "</a>" +
       '<p class="tg-link"><a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(url.replace(/^https?:\/\//i, "")) + "</a></p>" +
       (t.note ? '<p class="fine">' + fmt(t.note) + "</p>" : "") +

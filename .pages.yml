@@ -91,11 +91,11 @@ content:
           - name: telegramUrl
             label: Telegram group link
             type: string
-            description: "Example https://t.me/roxybchosts"
+            description: "Example https://t.me/bigolivestreamers"
           - name: telegramLabel
             label: Telegram link as you want it shown
             type: string
-            description: "Example t.me/roxybchosts"
+            description: "Example t.me/bigolivestreamers"
           - name: searchTerm
             label: What people should search in BIGO
             type: string
