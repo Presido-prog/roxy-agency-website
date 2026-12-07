@@ -217,6 +217,11 @@
       var el = document.getElementById(id);
       if (el) el.setAttribute("href", wa);
     });
+    var presidoWa = document.getElementById("presidoWa");
+    if (presidoWa) {
+      var presidoMsg = presidoWa.getAttribute("data-wa-text") || "";
+      presidoWa.setAttribute("href", wa + (presidoMsg ? "?text=" + encodeURIComponent(presidoMsg) : ""));
+    }
     var navWa = document.getElementById("navWa");
     if (navWa && s.headerCta) navWa.textContent = s.headerCta;
     var drawerWa = document.getElementById("drawerWa");
@@ -1036,6 +1041,7 @@
       renderAbout(data.about || {}, s);
       renderContact(data.contact || {}, s);
       renderFooter(s);
+      show("presido-cta");
       var load = document.getElementById("pageLoad");
       if (load) load.remove();
       ready(s);
