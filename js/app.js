@@ -8,6 +8,7 @@
     salary: "content/salary.json",
     referral: "content/referral.json",
     classes: "content/classes.json",
+    shop: "content/shop.json",
     videos: "content/videos.json",
     events: "content/events.json",
     gallery: "content/gallery.json",
@@ -585,6 +586,109 @@
     show("classes");
   }
 
+  function renderShop(shop) {
+    shop = shop || {};
+    var products = shop.products || [];
+    if (!products.length) {
+      hide("shop");
+      return;
+    }
+    var buyLabel = shop.buyButton || "Buy on Selar";
+    var cards = products
+      .map(function (p) {
+        var href = safeUrl(p.url);
+        var webp = assetUrl(p.image);
+        var fallback = assetUrl(p.imageFallback);
+        var alt = p.imageAlt || p.title || "";
+        var picture = "";
+        if (webp || fallback) {
+          var imgSrc = fallback || webp;
+          var img =
+            '<img src="' +
+            esc(imgSrc) +
+            '" alt="' +
+            esc(alt) +
+            '" width="600" height="600" loading="lazy" decoding="async">';
+          picture =
+            webp && fallback && webp !== fallback
+              ? '<picture><source type="image/webp" srcset="' + esc(webp) + '">' + img + "</picture>"
+              : img;
+        }
+        var cover = picture
+          ? href
+            ? '<a class="shop-cover" href="' +
+              esc(href) +
+              '" target="_blank" rel="noopener">' +
+              picture +
+              "</a>"
+            : '<div class="shop-cover">' + picture + "</div>"
+          : "";
+        var buy = href
+          ? '<a class="btn btn-gold" href="' +
+            esc(href) +
+            '" target="_blank" rel="noopener">' +
+            esc(buyLabel) +
+            '<span class="sr-only"> — ' +
+            esc(p.title || "this product") +
+            ", opens in a new tab</span></a>"
+          : "";
+        return (
+          '<article class="shop-card">' +
+          cover +
+          '<div class="shop-body">' +
+          (p.kind ? '<p class="shop-kind">' + esc(p.kind) + "</p>" : "") +
+          "<h3>" +
+          esc(p.title || "") +
+          "</h3>" +
+          (p.price || p.usd
+            ? '<p class="shop-price">' +
+              (p.price ? "<strong>" + esc(p.price) + "</strong>" : "") +
+              (p.usd ? '<span class="shop-usd">' + esc(p.usd) + "</span>" : "") +
+              "</p>"
+            : "") +
+          (p.priceNote ? '<p class="shop-price-note">' + esc(p.priceNote) + "</p>" : "") +
+          (p.blurb ? '<p class="shop-blurb">' + esc(p.blurb) + "</p>" : "") +
+          (p.caution ? '<p class="shop-caution">' + esc(p.caution) + "</p>" : "") +
+          buy +
+          "</div></article>"
+        );
+      })
+      .join("");
+    var store = safeUrl(shop.storeUrl);
+    var tip = safeUrl(shop.tipUrl);
+    document.getElementById("shop").innerHTML =
+      '<div class="wrap">' +
+      '<p class="sec-kicker">' +
+      esc(shop.kicker || "Shop") +
+      "</p>" +
+      '<h2 class="sec-h">' +
+      esc(shop.title || "Roxy BC Academy") +
+      "</h2>" +
+      (shop.sub ? '<p class="sec-sub">' + fmt(shop.sub) + "</p>" : "") +
+      '<div class="shop-grid">' +
+      cards +
+      "</div>" +
+      '<div class="shop-actions">' +
+      (store
+        ? '<a class="btn btn-navy" href="' +
+          esc(store) +
+          '" target="_blank" rel="noopener">' +
+          esc(shop.storeButton || "Visit the full store") +
+          '<span class="sr-only"> (opens in a new tab)</span></a>'
+        : "") +
+      (tip
+        ? '<a class="shop-tip" href="' +
+          esc(tip) +
+          '" target="_blank" rel="noopener">' +
+          esc(shop.tipLabel || "Show Love / tip") +
+          '<span class="sr-only"> (opens in a new tab)</span></a>'
+        : "") +
+      "</div>" +
+      (shop.fine ? '<p class="fine shop-fine">' + fmt(shop.fine) + "</p>" : "") +
+      "</div>";
+    show("shop");
+  }
+
   function renderVideos(v) {
     var items = (v && v.items) || (Array.isArray(v) ? v : []);
     if (!items.length) {
@@ -924,6 +1028,7 @@
       renderAcademy(data.academy || {}, data.salary || {});
       renderReferral(data.referral || {}, s);
       renderClasses(data.classes || {}, s);
+      renderShop(data.shop || {});
       renderVideos(data.videos);
       renderEvents(data.events);
       renderGallery(data.gallery);

@@ -1,0 +1,111 @@
+{
+  "linksNote": "Edit product links in each url below. storeUrl is the Visit the full store button. tipUrl is the Show Love / tip link. Buy buttons open these links in a new tab.",
+  "kicker": "Shop",
+  "title": "Roxy BC Academy",
+  "sub": "Classes, guides, a colouring book and custom work from Pride. Pick something you like and pay on Selar.",
+  "fine": "18+ for live host classes. These are classes, guides and made-to-order services. Results depend on you — nothing here promises income, beans or a ranking.",
+  "storeUrl": "https://selar.com/m/roxybc",
+  "storeButton": "Visit the full store",
+  "tipUrl": "https://selar.com/showlove/roxybc",
+  "tipLabel": "Show Love / tip",
+  "buyButton": "Buy on Selar",
+  "products": [
+    {
+      "kind": "Class",
+      "title": "BIGO Girl Power Host Class",
+      "blurb": "A live class on confidence, presence and respectful supporter relationships. Ladies and men are welcome.",
+      "price": "From ₦5,000",
+      "usd": "$4",
+      "priceNote": "Ladies. Men from ₦7,000 / $6",
+      "image": "assets/img/cover_bigo_host_class.webp",
+      "imageFallback": "assets/img/cover_bigo_host_class.jpg",
+      "imageAlt": "BIGO Girl Power Host Class cover. A smiling host in gold jewellery stands beside a ring light and a phone.",
+      "url": "https://selar.com/1u252t74xd"
+    },
+    {
+      "kind": "Class",
+      "title": "AI Skills Class",
+      "blurb": "A beginner-friendly live class on AI story videos, images, editing, ebooks and a simple website.",
+      "price": "From ₦10,000",
+      "usd": "$8",
+      "priceNote": "",
+      "image": "assets/img/cover_ai_skills_class.webp",
+      "imageFallback": "assets/img/cover_ai_skills_class.jpg",
+      "imageAlt": "AI Skills Class cover. A laptop shows a colourful edit, with a clapperboard, an open book and a small fox.",
+      "url": "https://selar.com/usq62z6292"
+    },
+    {
+      "kind": "Bundle",
+      "title": "Host + AI Bundle",
+      "blurb": "Both full courses together: the Girl Power Host Class and the AI Skills Class.",
+      "price": "₦60,000",
+      "usd": "$45",
+      "priceNote": "",
+      "image": "assets/img/cover_host_ai_bundle.webp",
+      "imageFallback": "assets/img/cover_host_ai_bundle.jpg",
+      "imageAlt": "Host plus AI Bundle cover, with the host class and the AI skills class shown side by side.",
+      "url": "https://selar.com/6r3k513626"
+    },
+    {
+      "kind": "Ebook",
+      "title": "How to Start Live Streaming From Your Phone",
+      "blurb": "A practical ebook on phone setup, gifts, safety and how agencies work.",
+      "price": "₦7,500",
+      "usd": "$6",
+      "priceNote": "",
+      "image": "assets/img/cover_live_streaming.webp",
+      "imageFallback": "assets/img/cover_live_streaming.jpg",
+      "imageAlt": "Ebook cover for How to Start Live Streaming From Your Phone, a practical guide for new hosts.",
+      "url": "https://selar.com/4g3135444t"
+    },
+    {
+      "kind": "Guide",
+      "title": "House Wiring for Beginners",
+      "blurb": "A beginner guide to household wiring ideas, with clear diagrams.",
+      "caution": "Not a substitute for a licensed electrician.",
+      "price": "₦12,500",
+      "usd": "$9",
+      "priceNote": "",
+      "image": "assets/img/cover_house_wiring.webp",
+      "imageFallback": "assets/img/cover_house_wiring.jpg",
+      "imageAlt": "House Wiring for Beginners cover, with a simple circuit diagram from the supply to a lamp.",
+      "url": "https://selar.com/97i17n7t47"
+    },
+    {
+      "kind": "Printable",
+      "title": "Color with Tobi and Roxy",
+      "blurb": "A printable colouring book starring Tobi, Roxy and their farm friends.",
+      "price": "₦8,500",
+      "usd": "$6",
+      "priceNote": "",
+      "image": "assets/img/cover_color_tobi_roxy.webp",
+      "imageFallback": "assets/img/cover_color_tobi_roxy.jpg",
+      "imageAlt": "Color with Tobi and Roxy cover. A child holding crayons stands beside a yellow chick in a flower field.",
+      "url": "https://selar.com/665641b914"
+    },
+    {
+      "kind": "Service",
+      "title": "A Website for Your Business",
+      "blurb": "A clean business website with a WhatsApp button, built for you.",
+      "price": "From ₦68,500",
+      "usd": "$50",
+      "priceNote": "",
+      "image": "assets/img/cover_website_build.webp",
+      "imageFallback": "assets/img/cover_website_build.jpg",
+      "imageAlt": "A Website for Your Business cover, showing a simple site with a WhatsApp button on a desktop and a phone.",
+      "url": "https://selar.com/4469252t6i"
+    },
+    {
+      "kind": "Service",
+      "title": "Custom AI Animated Story Video",
+      "blurb": "A custom animated story video with narration, music and captions.",
+      "price": "From ₦46,500",
+      "usd": "$35",
+      "priceNote": "",
+      "image": "assets/img/cover_ai_story_video.webp",
+      "imageFallback": "assets/img/cover_ai_story_video.jpg",
+      "imageAlt": "Custom AI animated story video cover. A child in a purple cloak walks with a lion cub through a glowing forest.",
+      "url": "https://selar.com/y47466g164"
+    }
+  ]
+}

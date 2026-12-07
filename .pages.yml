@@ -406,6 +406,94 @@ content:
             label: Pre-filled WhatsApp message
             type: string
 
+  - name: shop_group
+    label: Shop
+    type: group
+    items:
+      - name: shop
+        label: Shop / Roxy BC Academy
+        type: file
+        path: content/shop.json
+        format: json
+        fields:
+          - name: linksNote
+            label: Where to edit links
+            type: string
+            description: "Reminder only. It is not shown on the website. Change each product url, plus storeUrl and tipUrl."
+          - name: kicker
+            label: Small label above the title
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: sub
+            label: Intro
+            type: text
+          - name: fine
+            label: Small print under the buttons
+            type: text
+            description: "Keep the note that nothing here promises income."
+          - name: storeUrl
+            label: Full store link
+            type: string
+          - name: storeButton
+            label: Full store button text
+            type: string
+          - name: tipUrl
+            label: Show Love / tip link
+            type: string
+          - name: tipLabel
+            label: Show Love / tip text
+            type: string
+          - name: buyButton
+            label: Button on every product
+            type: string
+          - name: products
+            label: Products
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{title}"
+            fields:
+              - name: title
+                type: string
+                required: true
+              - name: kind
+                label: Small label (Class, Ebook, Guide, Service)
+                type: string
+              - name: blurb
+                label: One-line description
+                type: string
+              - name: price
+                label: Price in naira
+                type: string
+              - name: usd
+                label: Price in USD
+                type: string
+              - name: priceNote
+                label: Extra price line (optional)
+                type: string
+              - name: caution
+                label: Warning on the card (optional)
+                type: string
+                description: "House wiring must keep: Not a substitute for a licensed electrician."
+              - name: url
+                label: Selar product link
+                type: string
+                required: true
+              - name: image
+                label: Cover image path (WebP)
+                type: string
+                description: "Example assets/img/cover_bigo_host_class.webp"
+              - name: imageFallback
+                label: Cover image path (JPG)
+                type: string
+                description: "Example assets/img/cover_bigo_host_class.jpg"
+              - name: imageAlt
+                label: Cover description
+                type: string
+
   - name: media
     label: Videos, events & photos
     type: group
