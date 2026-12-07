@@ -1,0 +1,57 @@
+{
+  "kicker": "Classes",
+  "title": "Learn with Roxy BC",
+  "sub": "Step-by-step paid classes from a host trainer who has helped many hosts grow. Roxy BC works with hosts across **48+ African countries**, including Nigeria, Ghana, Uganda, South Africa, Kenya and Ethiopia, and our classes are open to students anywhere. **Bean goals are targets and a roadmap, not guarantees.** 18+ only.",
+  "schedule": "**Schedule:** live classes on **Thursdays and Sundays**. **BIGO Girl Power Host Class: 7 PM WAT. AI Skills Class: 9 PM WAT.** First sessions: **Thursday, December 17, 2026.** Every class has its own private Telegram group.",
+  "timeNote": "All times are WAT (West Africa Time, UTC+1, Lagos). Converting 7 PM WAT: 6 PM in Ghana, 8 PM in South Africa, 9 PM in Kenya, Uganda and Ethiopia. Converting 9 PM WAT: 8 PM in Ghana, 10 PM in South Africa, 11 PM in Kenya, Uganda and Ethiopia. Sessions are recorded if you can't make it live.",
+  "offers": [
+    {
+      "icon": "👑",
+      "title": "BIGO Girl Power Host Class",
+      "who": "For new and growing BIGO hosts who want confidence, presence and loyal supporters, the honest way. **Ladies and men are both welcome** (men pay ₦2,000 more on each option). 4 weeks, 8 live sessions on Thursdays and Sundays at **7 PM WAT**, starting **Thursday, December 17, 2026**, plus a private Telegram group.",
+      "modules": [
+        { "title": "1. Host mindset and identity", "text": "Confidence, consistency, your niche and brand, handling nerves and trolls." },
+        { "title": "2. Presence on camera", "text": "Lighting, sound, framing, voice and energy, and a simple show format that keeps people in the room." },
+        { "title": "3. Supporters, done respectfully", "text": "Greet by name, thank gifters sincerely, build real community. We never pressure or manipulate anyone." },
+        { "title": "4. Boundaries and safety", "text": "Spot scammers and fake agents, protect your accounts, never send money or private photos." },
+        { "title": "5. Events and PK strategy", "text": "Plan events, prepare for PK, work with co-hosts and use agency events." },
+        { "title": "6. Bean-goal roadmap", "text": "Read the BIGO salary ladder and set monthly targets. Roadmap targets: about 1M beans in ~6 months and 3M over a longer period. Targets only, not promises." },
+        { "title": "7. BIGO tools and rules", "text": "Live features, wallet, KYC, and what is allowed and what gets you banned." },
+        { "title": "8. Withdrawals and Payoneer", "text": "Cash-out options, Payoneer setup, name matching and fixing common payout problems. Never share your passwords or OTPs." }
+      ],
+      "tiers": [
+        { "name": "Single Session", "includes": "Any one live session plus recording", "price": "Ladies ₦5,000", "priceMen": "Men ₦7,000", "usd": "$4", "usdMen": "Men $5" },
+        { "name": "Full Course", "includes": "All 8 sessions, private group, templates, recordings, 2 weeks follow-up (2 instalments allowed: ladies 2 × ₦15,000, men 2 × ₦16,000)", "price": "Ladies ₦30,000", "priceMen": "Men ₦32,000", "usd": "$22", "usdMen": "Men $24" },
+        { "name": "1-on-1 Mentorship", "includes": "Full Course + 6 weeks of weekly private calls, stream reviews and a personal bean-goal plan. Limited slots.", "price": "Ladies ₦60,000", "priceMen": "Men ₦62,000", "usd": "$44", "usdMen": "Men $46" }
+      ],
+      "button": "Enrol in the Host Class",
+      "buttonMessage": "Hello Roxy BC, I want to enrol in the BIGO Girl Power Host Class"
+    },
+    {
+      "icon": "🤖",
+      "title": "AI Skills Class",
+      "who": "For anyone, anywhere, who wants practical, beginner-friendly digital skills with AI tools. **International students welcome; USD and BTC accepted.** 5 modules (about 2 hours each) on Thursdays and Sundays at **9 PM WAT**, starting **Thursday, December 17, 2026**, plus a private Telegram practice group.",
+      "modules": [
+        { "title": "1. AI story videos with lip sync", "text": "Story, consistent characters, voices, lip sync (every character speaks) and a talking-animal narrator." },
+        { "title": "2. CapCut editing", "text": "Cuts, captions, sound, vertical formats for TikTok, Reels and Shorts." },
+        { "title": "3. AI images", "text": "Prompting for characters, covers and posters, with a consistent style." },
+        { "title": "4. Ebooks and KDP basics", "text": "Choose a topic, write with AI, make a cover, and publish on Amazon KDP by the rules." },
+        { "title": "5. Simple websites", "text": "Build and publish a one-page site with a contact and WhatsApp button." }
+      ],
+      "tiers": [
+        { "name": "Single Module", "includes": "One module live plus recording", "price": "₦10,000", "usd": "$8" },
+        { "name": "Full AI Skills Class", "includes": "All 5 modules, private group, prompt lists, recordings, 2 weeks follow-up (2 instalments of ₦20,000 allowed)", "price": "₦40,000", "usd": "$30" },
+        { "name": "1-on-1 Project Mentorship", "includes": "Full class + 4 weeks of private weekly calls to build one real project (AI film series, ebook or website)", "price": "₦80,000", "usd": "$60" }
+      ],
+      "button": "Enrol in the AI Class",
+      "buttonMessage": "Hello Roxy BC, I want to enrol in the AI Skills Class"
+    }
+  ],
+  "bundle": "**Both full courses together: ladies ₦60,000 · men ₦62,000 · $45** (saves ₦10,000).",
+  "usdNote": "USD prices are rounded from ₦1,355 per US$1 (mid-market rate, December 7, 2026) and may be adjusted if the rate moves a lot.",
+  "payTitle": "How to enrol and pay",
+  "payText": "**In Nigeria:** 1) Pay by bank transfer to **Moniepoint · 7065046266 · Dsense Enterprises / Faharia Ibrahim Langkuk**. 2) Send your payment screenshot, your name and your class to WhatsApp **+234 706 504 6266**. 3) Once confirmed, you're added to the private class group. **International students: pay in USD via Payoneer to samsonlangkuk@gmail.com, or in BTC (WhatsApp +234 706 504 6266 for the wallet address). Send your payment screenshot to WhatsApp to be added to the class group.** *Paystack payment links will replace bank transfer once approved.* Only pay as instructed by us on that WhatsApp number, and we will never ask for your BIGO password, OTP or PIN.",
+  "refund": "**Refund and no guarantee:** full refund if you cancel before your first session starts; after that, fees are non-refundable (you keep recordings and the group). We teach skills and share a roadmap but **do not guarantee any income, beans, salary or ranking**; results depend on your effort and BIGO's rules. Roxy BC is an independent agency partner and these classes are not run by BIGO.",
+  "button": "Ask a question on WhatsApp",
+  "buttonMessage": "Hello Roxy BC, I have a question about the classes"
+}

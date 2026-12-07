@@ -7,6 +7,7 @@
     academy: "content/academy.json",
     salary: "content/salary.json",
     referral: "content/referral.json",
+    classes: "content/classes.json",
     videos: "content/videos.json",
     events: "content/events.json",
     gallery: "content/gallery.json",
@@ -496,6 +497,94 @@
     show("referral");
   }
 
+  function renderClasses(c, s) {
+    var offers = c.offers || [];
+    if (!offers.length) {
+      hide("classes");
+      return;
+    }
+    var blocks = offers
+      .map(function (o) {
+        var mods = (o.modules || [])
+          .map(function (m) {
+            return (
+              '<details class="card"><summary>' +
+              esc(m.title || "") +
+              '</summary><div class="body"><p>' +
+              fmt(m.text || "") +
+              "</p></div></details>"
+            );
+          })
+          .join("");
+        var rows = (o.tiers || [])
+          .map(function (t) {
+            return (
+              "<tr><td><strong>" +
+              esc(t.name) +
+              "</strong></td><td>" +
+              fmt(t.includes) +
+              "</td><td><strong>" +
+              esc(t.price) +
+              "</strong>" +
+              (t.priceMen ? "<br>" + esc(t.priceMen) : "") +
+              "</td><td><strong>" +
+              esc(t.usd || "") +
+              "</strong>" +
+              (t.usdMen ? "<br>" + esc(t.usdMen) : "") +
+              "</td></tr>"
+            );
+          })
+          .join("");
+        return (
+          '<div class="class-offer" style="margin-top:34px">' +
+          '<h3 class="display" style="font-size:1.35rem"><span class="ico-pill">' +
+          esc(o.icon || "•") +
+          "</span> " +
+          esc(o.title || "") +
+          "</h3>" +
+          (o.who ? "<p>" + fmt(o.who) + "</p>" : "") +
+          '<div class="acc">' +
+          mods +
+          "</div>" +
+          '<div class="table-wrap" tabindex="0"><table><thead><tr><th>Option</th><th>What you get</th><th>Price (Naira)</th><th>USD</th></tr></thead><tbody>' +
+          rows +
+          "</tbody></table></div>" +
+          '<p style="margin-top:14px"><a class="btn btn-wa" href="' +
+          esc(waLink(s, o.buttonMessage || "Hello Roxy BC, I want to enrol in a class")) +
+          '">' +
+          esc(o.button || "Enrol on WhatsApp") +
+          "</a></p></div>"
+        );
+      })
+      .join("");
+    document.getElementById("classes").innerHTML =
+      '<div class="wrap">' +
+      '<p class="sec-kicker">' +
+      esc(c.kicker || "Classes") +
+      "</p>" +
+      '<h2 class="sec-h">' +
+      esc(c.title || "") +
+      "</h2>" +
+      (c.sub ? '<p class="sec-sub">' + fmt(c.sub) + "</p>" : "") +
+      (c.schedule ? '<div class="pay-card"><p style="margin:0">' + fmt(c.schedule) + "</p></div>" : "") +
+      (c.timeNote ? '<p class="note">' + fmt(c.timeNote) + "</p>" : "") +
+      blocks +
+      (c.bundle ? '<p class="note" style="margin-top:22px">' + fmt(c.bundle) + "</p>" : "") +
+      (c.usdNote ? '<p class="note">' + fmt(c.usdNote) + "</p>" : "") +
+      '<div class="pay-card"><p style="margin:0 0 8px"><strong>' +
+      esc(c.payTitle || "How to enrol and pay") +
+      '</strong></p><p style="margin:0">' +
+      fmt(c.payText || "") +
+      "</p></div>" +
+      (c.refund ? '<p class="note">' + fmt(c.refund) + "</p>" : "") +
+      '<p style="margin-top:18px"><a class="btn btn-gold" href="' +
+      esc(waLink(s, c.buttonMessage || "Hello Roxy BC, I have a question about the classes")) +
+      '">' +
+      esc(c.button || "Ask on WhatsApp") +
+      "</a></p></div>";
+    show("classes");
+  }
+
   function renderVideos(v) {
     var items = (v && v.items) || (Array.isArray(v) ? v : []);
     if (!items.length) {
@@ -834,6 +923,7 @@
       renderJoin(data.join || {}, s);
       renderAcademy(data.academy || {}, data.salary || {});
       renderReferral(data.referral || {}, s);
+      renderClasses(data.classes || {}, s);
       renderVideos(data.videos);
       renderEvents(data.events);
       renderGallery(data.gallery);
