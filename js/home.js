@@ -68,7 +68,8 @@
             if (otherCard) otherCard.classList.remove("is-playing");
           }
         });
-        video.muted = false;
+        var keepMuted = card.getAttribute("data-muted") === "true";
+        video.muted = keepMuted;
         video.controls = true;
         video.play().catch(function () {
           video.muted = true;
