@@ -1,6 +1,11 @@
 /* ============================================================
    ROXY BC AGENCY — daily links live here.
    To swap today's BIGO invite, change ONLY the inviteUrl value.
+
+   GOOGLE FORM (admin / recruiter applications):
+   Paste the full form URL between the quotes on adminFormUrl.
+   Example: adminFormUrl: "https://forms.gle/your-form-id"
+   Leave it empty ("") to keep the button as "Applications opening soon".
    ============================================================ */
 window.ROXY_CONFIG = {
   agencyName: "Roxy BC Agency",
@@ -13,5 +18,6 @@ window.ROXY_CONFIG = {
   whatsappDisplay: "+234 706 504 6266",
   telegramGroup: "https://t.me/bigolivestreamers",
   email: "bigosalary@gmail.com",
-  ownerPin: "2026"
+  ownerPin: "2026",
+  adminFormUrl: ""
 };

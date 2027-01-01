@@ -1,4 +1,5 @@
 (function () {
+  document.documentElement.classList.add("js");
   var cfg = window.ROXY_CONFIG || {};
   var NOTES_KEY = "roxy-bc-notes-v1";
   var MOD_KEY = "roxy-bc-moderation";
@@ -37,6 +38,34 @@
     $all("[data-invite-text]").forEach(function (el) {
       el.textContent = cfg.inviteUrl;
     });
+    applyAdminForm();
+  }
+
+  function applyAdminForm() {
+    var url = String(cfg.adminFormUrl || "").trim();
+    var ready = /^https?:\/\//i.test(url);
+    $all("[data-admin-form]").forEach(function (el) {
+      if (ready) {
+        el.setAttribute("href", url);
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener");
+        el.removeAttribute("aria-disabled");
+        el.classList.remove("is-soon");
+        el.textContent = "Apply to become an admin";
+      } else {
+        el.setAttribute("href", "#admin");
+        el.removeAttribute("target");
+        el.setAttribute("aria-disabled", "true");
+        el.classList.add("is-soon");
+        el.textContent = "Applications opening soon";
+      }
+    });
+    var note = $("#adminFormNote");
+    if (note) {
+      note.textContent = ready
+        ? "The application form opens in a new tab. Hosts and applicants must be 18 or older, per BIGO's rules. Recruiter rewards are not guaranteed."
+        : "The Google Form for admin and recruiter applications will open here. Until the form link is added, use the WhatsApp group and tell an admin you want to recruit.";
+    }
   }
 
   function setupMenu() {
@@ -309,10 +338,52 @@
     render();
   }
 
+  function setupSalarySearch() {
+    var input = $("#salarySearch");
+    var table = $("#salaryTable");
+    var empty = $("#salaryEmpty");
+    if (!input || !table) return;
+    var rows = $all("tbody tr", table);
+    input.addEventListener("input", function () {
+      var q = String(input.value || "").trim().toLowerCase();
+      var shown = 0;
+      rows.forEach(function (row) {
+        var match = !q || row.textContent.toLowerCase().indexOf(q) !== -1;
+        row.hidden = !match;
+        if (match) shown += 1;
+      });
+      if (empty) empty.hidden = shown !== 0;
+    });
+  }
+
+  function setupReveal() {
+    var items = $all(".reveal");
+    if (!items.length) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      items.forEach(function (el) { el.classList.add("is-in"); });
+      return;
+    }
+    if (!("IntersectionObserver" in window)) {
+      items.forEach(function (el) { el.classList.add("is-in"); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+    items.forEach(function (el) { io.observe(el); });
+  }
+
   applyLinks();
   setupMenu();
   setupHostVideos();
   setupGallery();
   setupCountries();
   setupNotes();
+  setupSalarySearch();
+  setupReveal();
 })();

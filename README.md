@@ -110,4 +110,8 @@ npx flypod update
 
 WhatsApp: [0706 504 6266](https://wa.me/2347065046266) · Email: [bigosalary@gmail.com](mailto:bigosalary@gmail.com)
 
-18+ only. Roxy Agency is an independent agency working with BIGO LIVE; earnings depend on meeting BIGO targets.
+Hosts must be 18 or older, per BIGO's rules. Roxy Agency is an independent agency working with BIGO LIVE; earnings depend on meeting BIGO targets.
+
+## Admin / recruiter Google Form
+
+The homepage button **Applications opening soon** reads `adminFormUrl` in `js/config.js`. Paste the Google Form URL between the quotes, save, and republish. Leave the value empty to keep applications closed.
