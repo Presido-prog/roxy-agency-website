@@ -359,6 +359,7 @@ content:
               - name: hours
                 label: Live hours
                 type: string
+                description: Monthly live hours as printed on the official Africa sheet.
               - name: salary
                 label: Host salary
                 type: string
