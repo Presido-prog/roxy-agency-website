@@ -12,7 +12,7 @@ window.ROXY_CONFIG = {
   bigoName: "roxy ng",
   agentId: "709797794",
   searchTerm: "presido",
-  inviteUrl: "https://slink.bigovideo.tv/KVGJlt?new_source=5",
+  inviteUrl: "https://slink.bigovideo.tv/fWMjBc?new_source=5",
   whatsappGroup: "https://chat.whatsapp.com/HKxdZvjY1Xx800LqatrAEj?s=sh&p=a&iam=2",
   whatsappChat: "https://wa.me/2347065046266",
   whatsappDisplay: "+234 706 504 6266",
